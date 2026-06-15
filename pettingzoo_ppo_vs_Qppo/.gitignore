@@ -1,0 +1,13 @@
+# Environments
+.venv/
+swarm_gpu_final/
+__pycache__/
+
+# Large Model Files (They are too big for Git)
+*.zip
+checkpoints/
+boss_checkpoints/
+qppo_boss_checkpoints/
+
+# System files
+.DS_Store

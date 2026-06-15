@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<sdf version="1.5">
+  <world name="default">
+    <include><uri>model://sun</uri></include>
+    <include><uri>model://ground_plane</uri></include>
+
+    <!-- Obstacle 1 (Center) -->
+    <model name="obs_1"><pose>1.2 0 0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><cylinder><radius>0.2</radius><length>0.5</length></cylinder></geometry></collision>
+      <visual name="v"><geometry><cylinder><radius>0.2</radius><length>0.5</length></cylinder></geometry></visual></link>
+    </model>
+
+    <!-- Obstacle 2 (Left) -->
+    <model name="obs_2"><pose>2.0 1.2 0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><cylinder><radius>0.2</radius><length>0.5</length></cylinder></geometry></collision>
+      <visual name="v"><geometry><cylinder><radius>0.2</radius><length>0.5</length></cylinder></geometry></visual></link>
+    </model>
+
+    <!-- Obstacle 3 (Right) -->
+    <model name="obs_3"><pose>2.0 -0.6 0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><cylinder><radius>0.2</radius><length>0.5</length></cylinder></geometry></collision>
+      <visual name="v"><geometry><cylinder><radius>0.2</radius><length>0.5</length></cylinder></geometry></visual></link>
+    </model>
+  </world>
+</sdf>
